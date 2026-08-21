@@ -1,0 +1,32 @@
+<html>
+<body>
+    <h2>Food Template</h2>
+    <div>
+      
+            <ul>
+                <%food.map((ele)=>{%>
+                    <li>
+                        <%= ele.name %>
+                    </li>
+                    <img src=
+                    <%= ele.image %>
+                    >
+                    <%})%>
+            </ul>
+    
+    </div>
+    <br>
+    <br>
+    <div>
+        <form action="/example/add" method="POST" enctype="multipart/form-data">
+            <input type="text" name="name">
+            <br>
+            <br>
+            <input type="file" name="image">
+            <br>
+            <button type="submit">+Add</button>
+        </form>
+    </div>
+</body>
+
+</html>
