@@ -1,24 +1,33 @@
 <html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <title>YOYOYO</title>
+    </head>
 <body>
     <h2>Food Template</h2>
     <div>
-      
             <ul>
-                <%food.map((ele)=>{%>
+                <%food.map((ele,i)=>{%>
                     <li>
-                        <%= ele.name %>
+                       <p class="text"> <%= ele.name %></p>
+                        <img
+                        height="200px"
+                        width="200px"
+                        src=
+                        <%= ele.image %>
+                        >
+                        <form action="/example/food/<%=i%>?_method=DELETE" method="POST">
+                            <button type="submit" style="padding: 5px;background-color: rgb(238, 100, 100); border-radius: 5px;border: 0px;">Delete</button>
+                        </form>
+                        <a href="/example/food/<%=i%>">EDIT</a>
                     </li>
-                    <img src=
-                    <%= ele.image %>
-                    >
                     <%})%>
             </ul>
-    
     </div>
     <br>
     <br>
     <div>
-        <form action="/example/add" method="POST" enctype="multipart/form-data">
+        <form action="/example/food" method="POST" enctype="multipart/form-data">
             <input type="text" name="name">
             <br>
             <br>
@@ -27,6 +36,7 @@
             <button type="submit">+Add</button>
         </form>
     </div>
+    <script src="script.js"></script>
 </body>
 
 </html>
