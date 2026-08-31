@@ -9,9 +9,11 @@
   "author": "adam",
   "license": "ISC",
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "ejs": "^6.0.1",
     "express": "^5.2.1",
     "method-override": "^3.0.0",
+    "mongoose": "^9.9.4",
     "multer": "^2.2.0",
     "nodemon": "^3.1.14",
     "path": "^0.12.7"
